@@ -2,7 +2,7 @@
 // one bank's whole book), then the RBI notice, then the twist: the SMS was also the alarm. No photos: the phone, the
 // SMS bubbles, the receipt and the notice are drawn in code (objects and documents only, no people).
 // Every time comes from T in ../captions.js (word onsets), so the English film (../../sms-alert-charge-en) reuses this file.
-import { setup, kitInit, ST, bakeSticker, loadImg, sticker, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed,
+import { setup, kitInit, ST, bakeSticker, bakePrint, loadImg, sticker, print, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed,
   pop, text, measure, typed, counter, hand, strokeOn, ring, strike, tick, cross, arrow, paper, priceTag, navyTab, stamp, highlight } from './kit.js';
 import { T, LANG } from './captions.js';
 export { renderFilm, audit, buildEvents, DUR } from './kit.js';
@@ -10,9 +10,12 @@ const L = (hi, en) => (LANG === 'en' ? en : hi);
 
 export async function init() {
   await kitInit();
-  const names = ['chai'];
+  const names = ['chai', 'manphone', 'happyphone', 'teastall_photo'];
   const I = Object.fromEntries(await Promise.all(names.map(async n => [n, await loadImg(`img/${n}.png`)])));
   ST.chai = bakeSticker(I.chai, 170);
+  ST.man = bakeSticker(I.manphone, 470); ST.manS = bakeSticker(I.manphone, 300);
+  ST.happy = bakeSticker(I.happyphone, 420, { edge: 0 });
+  ST.stall = bakePrint(I.teastall_photo, 440, 560, { fx: .45, fy: .62 });
 }
 
 // ---------- drawn objects ----------
@@ -36,30 +39,27 @@ function calPage(q, top, big) {
 
 // ================= 1 · hook: the SMS everyone thinks is free =================
 function b1(g, t) {
-  pop(g, t, T.hook, 330, 830, q => phone(q, 380, 700, s => {
-    text(s, '10:42', 0, -250, { f: MONO, size: 24, c: C.inkSoft, align: 'center' });
-    s.save(); s.translate(0, -120); smsBubble(s, 300, ['BANK ALERT', 'Rs 20 debited', 'via UPI. Avl bal…']); s.restore();
-  }), { rot: -.03 });
-  pop(g, t, T.free, 790, 620, q => priceTag(q, 'FREE?', { size: 72, fill: C.green }), { rot: .05 });
-  if (t >= T.youPay) strike(g, t, T.youPay, 650, 600, 950, 640, { c: C.red, w: 10 });
-  pop(g, t, T.youPay + .3, 800, 850, q => stamp(q, L('NAHI', 'NOT FREE'), { size: 62, c: C.red, rot: -.1 }), { thump: true });
-  hand(g, t, T.youPay + .9, L('har saal bharte the', 'you paid every year'), 590, 1040, { size: 46, c: C.ink, d: .6 });
+  sticker(g, t, T.hook, 'man', 300, 900, { rot: -.02 });
+  pop(g, t, T.hook + .5, 760, 520, q => smsBubble(q, 400, ['BANK ALERT', 'Rs 20 debited via UPI', 'Avl bal Rs 4,312']), { rot: .03 });
+  arrow(g, t, T.hook + .6, 560, 560, 400, 760, { c: C.ink, w: 4, bend: .25, d: .3 });
+  pop(g, t, T.free, 800, 760, q => priceTag(q, 'FREE?', { size: 72, fill: C.green }), { rot: .05 });
+  if (t >= T.youPay) strike(g, t, T.youPay, 660, 740, 960, 780, { c: C.red, w: 10 });
+  pop(g, t, T.youPay + .3, 810, 960, q => stamp(q, L('NAHI', 'NOT FREE'), { size: 62, c: C.red, rot: -.1 }), { thump: true });
+  hand(g, t, T.youPay + .9, L('har saal bharte the', 'you paid every year'), 600, 1150, { size: 44, c: C.ink, d: .6 });
 }
 
 // ================= 2 · every UPI payment, one SMS; from January many stop =================
 function b2(g, t) {
   pop(g, t, T.upi - .4, 40, 330, q => navyTab(q, L('HAR UPI PAYMENT', 'EVERY UPI PAYMENT')));
-  pop(g, t, T.upi, 300, 860, q => phone(q, 360, 660, s => {
-    const rows = [[T.chai, ['Rs 20 · CHAI', 'debited via UPI']], [T.smsCome, ['Rs 60 · AUTO', 'debited via UPI']], [T.smsCome + .5, ['Rs 35 · DOODH', 'debited via UPI']]];
-    rows.forEach(([a, lines], i) => { if (t >= a) { s.save(); s.globalAlpha *= kk(t, a, .2); s.translate(0, -170 + i * 140); smsBubble(s, 290, lines); s.restore(); } });
-  }), { rot: -.02 });
-  for (const a of [T.chai, T.smsCome, T.smsCome + .5]) reg(a, 'pop');
-  pop(g, t, T.jan, 790, 640, q => calPage(q, 'JAN 2027', '1'), { rot: .04 });
-  if (t >= T.stop) cross(g, t, T.stop, 300, 860, 150, { c: C.red, w: 12 });
-  sticker(g, t, T.chai, 'chai', 860, 960, { rot: .05 });
-  hand(g, t, T.stop + .3, L('band?', 'stops?'), 640, 830, { size: 60, d: .3 });
-  pop(g, t, T.gain, 290, 1210, q => priceTag(q, L('FAAYDA?', 'SAVING?'), { size: 56, fill: C.green }), { rot: -.03 });
-  pop(g, t, T.risk, 780, 1210, q => priceTag(q, L('KHATRA?', 'RISK?'), { size: 56, fill: C.red }), { rot: .03 });
+  print(g, t, T.upi, 'stall', 270, 720, { rot: -.03 });
+  sticker(g, t, T.chai, 'chai', 450, 960, { rot: .06 });
+  const rows = [[T.chai, ['Rs 20 · CHAI', 'debited via UPI']], [T.smsCome, ['Rs 60 · AUTO', 'debited via UPI']], [T.smsCome + .5, ['Rs 35 · DOODH', 'debited via UPI']]];
+  rows.forEach(([a, lines], i) => pop(g, t, a, 790, 470 + i * 130, q => smsBubble(q, 360, lines), { dy: 10 }));
+  if (t >= T.stop) cross(g, t, T.stop, 790, 600, 150, { c: C.red, w: 12 });
+  pop(g, t, T.jan, 800, 960, q => calPage(q, 'JAN 2027', '1', 230), { rot: .04 });
+  hand(g, t, T.stop + .3, L('band?', 'stops?'), 600, 1120, { size: 58, d: .3 });
+  pop(g, t, T.gain, 290, 1260, q => priceTag(q, L('FAAYDA?', 'SAVING?'), { size: 52, fill: C.green }), { rot: -.03 });
+  pop(g, t, T.risk, 780, 1270, q => priceTag(q, L('KHATRA?', 'RISK?'), { size: 52, fill: C.red }), { rot: .03 });
 }
 
 // ================= 3 · the receipt: one account's SMS fee =================
@@ -124,9 +124,10 @@ function b5(g, t) {
 
 // ================= 6 · good news: the fee is gone =================
 function b6(g, t) {
-  pop(g, t, T.saved, 540, 700, q => priceTag(q, '₹60–70', { size: 120, fill: C.green, sub: L('BACHE · HAR SAAL', 'SAVED · EVERY YEAR') }), { thump: true, rot: -.03 });
-  tick(g, t, T.good, 260, 1000, 70);
-  hand(g, t, T.good + .1, L('achhi khabar!', 'good news!'), 340, 1030, { size: 72, c: C.green, d: .45 });
+  sticker(g, t, T.saved - .3, 'happy', 170, 880);
+  pop(g, t, T.saved, 720, 620, q => priceTag(q, '₹60–70', { size: 96, fill: C.green, sub: L('BACHE · HAR SAAL', 'SAVED · EVERY YEAR') }), { thump: true, rot: -.03 });
+  tick(g, t, T.good, 560, 960, 60);
+  hand(g, t, T.good + .1, L('achhi khabar!', 'good news!'), 630, 985, { size: 64, c: C.green, d: .45 });
 }
 
 // ================= 7 · the twist: the SMS was the alarm =================
@@ -174,14 +175,15 @@ function b9(g, t) {
 
 // ================= 10 · comment card, and the loop back to the hook =================
 function b10(g, t) {
-  pop(g, t, T.comment, 540, 620, q => {
-    paper(q, 640, 360, { fill: '#fff3c4', ruled: false, seed: 6, tapeW: 140 });
-    text(q, L('COMMENT MEIN LIKHO', 'COMMENT ONE WORD'), 0, -90, { f: MONO, size: 30, c: C.inkSoft, align: 'center', track: 2 });
+  pop(g, t, T.comment, 540, 520, q => {
+    paper(q, 620, 320, { fill: '#fff3c4', ruled: false, seed: 6, tapeW: 140 });
+    text(q, L('COMMENT MEIN LIKHO', 'COMMENT ONE WORD'), 0, -80, { f: MONO, size: 30, c: C.inkSoft, align: 'center', track: 2 });
   }, { rot: -.02 });
-  pop(g, t, T.word, 540, 700, q => text(q, 'ALERT', 0, 0, { size: 130, c: C.brick, align: 'center' }), { thump: true });
-  pop(g, t, T.remember, 540, 1040, q => text(q, 'SMS = FREE?', 0, 0, { size: 96, c: C.ink, align: 'center' }));
-  if (t >= T.loop + .6) strike(g, t, T.loop + .6, 600, 1010, 860, 1005, { c: C.red, w: 10 });
-  pop(g, t, T.loop + .9, 540, 1200, q => stamp(q, L('KABHI NAHI THA', 'IT NEVER WAS'), { size: 52, c: C.red, rot: -.06 }), { thump: true });
+  pop(g, t, T.word, 540, 620, q => text(q, 'ALERT', 0, 0, { size: 130, c: C.brick, align: 'center' }), { thump: true });
+  sticker(g, t, T.remember, 'manS', 230, 1050, { rot: -.02 });
+  pop(g, t, T.remember + .2, 700, 1000, q => text(q, 'SMS = FREE?', 0, 0, { size: 80, c: C.ink, align: 'center' }));
+  if (t >= T.loop + .6) strike(g, t, T.loop + .6, 760, 975, 960, 970, { c: C.red, w: 10 });
+  pop(g, t, T.loop + .9, 700, 1170, q => stamp(q, L('KABHI NAHI THA', 'IT NEVER WAS'), { size: 48, c: C.red, rot: -.06 }), { thump: true });
 }
 
 setup({
