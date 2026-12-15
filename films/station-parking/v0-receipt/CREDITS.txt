@@ -1,0 +1,7 @@
+Photo credits (photos cut out, cropped and edited for this video):
+
+garage photo: "Parked cars in an underground garage" by Quilia, Unsplash License (https://unsplash.com/license) - https://unsplash.com/photos/orGJcWVI6js
+indcar: "A car on a road in India" by Vignesh Rajendran, Unsplash License (https://unsplash.com/license) - https://unsplash.com/photos/x-dyoS4EmM8
+station photo: "Ujjain Junction train station at night" by Meet Gada, Unsplash License (https://unsplash.com/license) - https://unsplash.com/photos/Fcb3xI_hWyc
+
+Logo: Paisa Explain. Voice: own (ElevenLabs). Music and sound effects: synthesized in code. Fonts: Poppins, IBM Plex Mono, Kalam (SIL OFL).

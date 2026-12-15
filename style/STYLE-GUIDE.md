@@ -18,6 +18,8 @@ Decided with the user after the first films (Dec 2026). Where the measured analy
 - **Voiceover language (user, 2026-12-14):** everyday mixed Hinglish, the way people actually talk, not pure Hindi.
   Common English words stay English (government, budget, loss, profit, average, total, pending, next time), and all
   numbers are spoken in English ("twenty-six rupees", "fifty-four lakh"); keep ~130 words for ~55 s.
+- **Voice (user, 2026-12-15):** male only, ElevenLabs "Arjun - Indian Hinglish" for Hinglish and English films alike;
+  no female voices.
 - **English variant:** some films also get an English script read in an Indian-English voice, as a separate film
   folder `films/<slug>-en/` (English captions and on-screen text).
 - **Pictures:** real photos only (Wikimedia Commons / Openverse, free licences), cut out with a white sticker edge, or

@@ -9,3 +9,8 @@
 | 2026-12-14 | fastag-annual-pass | ₹3,075 ka FASTag pass, 200 toll free: sarkar ghaate mein ya faayde mein? | 7 · Government money flows | 60 s | scripted |
 | 2026-12-14 | unpaid-challans | Challan kata, par bhara kisne? ₹50,000 करोड़ ka bakaya | 7 · Government money flows | 60 s | scripted |
 | 2026-12-14 | used-cooking-oil | Samosa wale ka jala hua tel: kachra nahi, ₹60 litre ka maal | 4 · Ugly but rich | 60 s | scripted |
+| 2026-12-15 | sms-alert-charge | Bank Ka ₹15 Wala SMS: January Se Band, Par Alarm Bhi Band? | 5 · The "free" that isn't | ~110 s | scripted |
+| 2026-12-15 | tirupati-hair | Tirupati Mein Diye Baal Kahan Jaate Hain? ₹175 Crore Se Wig Tak | 4 · Ugly but rich | ~115 s | scripted |
+| 2026-12-15 | patang-paise | ₹10 Ki Patang, Banane Wali Ko 14 Paise: Uttarayan Ka Asli Hisaab | 3 · Seasonal goldmines | ~105 s | scripted |
+| 2026-12-15 | station-parking | Station Parking Airport Se Mehengi Kyun? ₹84,000 Roz Ka Theka | 2 · Rent from nothing | ~105 s | scripted |
+| 2026-12-15 | shaadi-kharcha | Ek Raat Ki Shaadi, Poore Saal Ki Kamai: ₹7.5 Lakh Crore Ka Season | 8 · Status purchases | ~110 s | scripted |

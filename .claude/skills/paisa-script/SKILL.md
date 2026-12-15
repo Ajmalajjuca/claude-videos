@@ -36,14 +36,14 @@ plugs into this repo. Where this file and the prompt disagree on the script itse
 5. Tell the user, in Hinglish: the files are saved; record `script.txt` with the VOICE DIRECTIONS (ElevenLabs, the
    same voice as before), save the MP3 as `films/<slug>/audio/vo.mp3`, then say how many storyboard versions they
    want. That hand-off continues with the **paisa-board-video** skill.
-   If the ElevenLabs MCP is connected, Claude can record it instead: voice **"Laura - a top narration voice"**
-   (`GZ4PpFJV8ikEGUtBrjK7`, female, so feminine first-person verbs like "बताती हूँ"), model `eleven_v4`,
-   generations_count 1, download content_url to `audio/vo.mp3`. Laura reads ~115–125 WPM and Hindi ₹ figures are
-   long to say, so a 140-word script runs ~62–82 s; warn the user when a script is number-heavy.
-   English variant: voice **"Zara - Tech Reels & Shorts Influencer"** (`Qt0JjmIPLokVf2q0ML7j`, Indian-English
-   female); save as a separate film `films/<slug>-en/`.
-   Credits: the account is on the FREE plan (10,000 credits/month, ~1 credit per character); check
-   account_get_usage before recording and never re-generate to retry.
+   If the ElevenLabs MCP is connected, Claude can record it instead. **Default voice (user, 2026-12-15): male only,
+   "Arjun - Indian Hinglish"** (`3GWSpjn7tfVISB5tun6E`) for BOTH the Hinglish film and the English variant
+   (`films/<slug>-en/`). Male first-person verbs ("बताता हूँ", "दिखाता हूँ"). No female voices (Laura and Zara are retired;
+   their old takes stay in `audio/v3-laura/`, `audio/v3-zara/`). Model `eleven_v4`, generations_count 1; put the
+   tagged take text ([warmly], [curious], [pause]…) in `audio/male-arjun/script.txt`, keep `script.txt` tag-free, and
+   download the result to `audio/vo.mp3`. Arjun's takes ran ~88–99 s for ~250–290 words (Hinglish).
+   Credits: the account is on the FREE plan (10,000 credits/month, ~1 credit per character; a ~1,400-character script
+   costs ~1,500 with tags); check account_get_usage before recording and never re-generate to retry.
 
 ## House override: voiceover language (user, 2026-12-14)
 The user found pure Hindi unnatural. This overrides the prompt's language step for the VOICEOVER SCRIPT:
