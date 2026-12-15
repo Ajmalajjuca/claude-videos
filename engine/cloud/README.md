@@ -1,16 +1,20 @@
-# Cloud stand-ins (for sessions without the Lemo-Opuscar render core)
+# Rendering in a cloud session (no local machine)
 
-Written in a Claude Code cloud session (2026-12-15) so `engine/pe` works without `~/lemo-opuscar`:
+Use the real render core, **Lemo-Opuscar** (public: https://github.com/lemomo-ai/lemo-opuscar), at the same commit as
+the local machine (2026-12-15: `439b98a`), so cloud renders match local ones frame for frame and in loudness.
 
-- `render/`: page.mjs, still.mjs, events.mjs, video.mjs, mux.sh with the same interface as `core/render`
-  (Playwright Chromium + ffmpeg; frames from `window.render(t)`, N parallel slices, loudnorm to −14 LUFS).
-- `scribe2words.py`: ElevenLabs Scribe word timings → `audio/words.json` + `lines.json` (audio tags dropped).
-- `unsplash_get.py`: save an Unsplash photo as `dl/<name>/full.png` + its credit in `dl/credits.json`.
-
-Setup in a fresh container:
 ```sh
-mkdir -p ~/lemo-opuscar/core ~/lemo-opuscar/.venv/bin ~/models
-cp -r engine/cloud/render ~/lemo-opuscar/core/render && ln -sf "$(command -v python3)" ~/lemo-opuscar/.venv/bin/python
-pip install scipy soundfile onnxruntime pillow numpy
-for m in isnet-general-use u2net_human_seg; do curl -sfL -o ~/models/$m.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/$m.onnx; done
+git clone --filter=blob:none https://github.com/lemomo-ai/lemo-opuscar.git ~/lemo-opuscar && git -C ~/lemo-opuscar checkout 439b98a
+(cd ~/lemo-opuscar && npm install && python3 -m venv --system-site-packages .venv && .venv/bin/python -m pip install -r requirements.txt onnxruntime)
+# ffmpeg 7+ is required (mux.sh); Ubuntu's 6.1 is too old: use a static build
+mkdir -p ~/ffmpeg7 && curl -sfL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C ~/ffmpeg7
+export PATH=$(ls -d ~/ffmpeg7/*/bin):$PATH
+export PLAYWRIGHT_CHROME=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell   # match playwright-core
+mkdir -p ~/models && for m in isnet-general-use u2net_human_seg; do curl -sfL -o ~/models/$m.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/$m.onnx; done
 ```
+Then `engine/pe build <film>/<version>` as usual.
+
+Helpers kept here:
+- `scribe2words.py`: ElevenLabs Scribe word timings → `audio/words.json` + `lines.json` (audio tags dropped), when whisper's model hosts are blocked.
+- `unsplash_get.py`: save an Unsplash photo as `dl/<name>/full.png` + its credit in `dl/credits.json` (when Wikimedia/Openverse rate-limit the cloud IP).
+- `render/`: an older Playwright stand-in for the core; only for when Lemo-Opuscar can't be installed (output differs from local).

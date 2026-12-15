@@ -2,13 +2,18 @@
 // one bank's whole book), then the RBI notice, then the twist: the SMS was also the alarm. No photos: the phone, the
 // SMS bubbles, the receipt and the notice are drawn in code (objects and documents only, no people).
 // Every time comes from T in ../captions.js (word onsets), so the English film (../../sms-alert-charge-en) reuses this file.
-import { setup, kitInit, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed,
+import { setup, kitInit, ST, bakeSticker, loadImg, sticker, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed,
   pop, text, measure, typed, counter, hand, strokeOn, ring, strike, tick, cross, arrow, paper, priceTag, navyTab, stamp, highlight } from './kit.js';
 import { T, LANG } from './captions.js';
 export { renderFilm, audit, buildEvents, DUR } from './kit.js';
 const L = (hi, en) => (LANG === 'en' ? en : hi);
 
-export async function init() { await kitInit(); }
+export async function init() {
+  await kitInit();
+  const names = ['chai'];
+  const I = Object.fromEntries(await Promise.all(names.map(async n => [n, await loadImg(`img/${n}.png`)])));
+  ST.chai = bakeSticker(I.chai, 170);
+}
 
 // ---------- drawn objects ----------
 function phone(q, w, h, screen) {
@@ -51,7 +56,8 @@ function b2(g, t) {
   for (const a of [T.chai, T.smsCome, T.smsCome + .5]) reg(a, 'pop');
   pop(g, t, T.jan, 790, 640, q => calPage(q, 'JAN 2027', '1'), { rot: .04 });
   if (t >= T.stop) cross(g, t, T.stop, 300, 860, 150, { c: C.red, w: 12 });
-  hand(g, t, T.stop + .3, L('band?', 'stops?'), 700, 880, { size: 60, d: .3 });
+  sticker(g, t, T.chai, 'chai', 860, 960, { rot: .05 });
+  hand(g, t, T.stop + .3, L('band?', 'stops?'), 640, 830, { size: 60, d: .3 });
   pop(g, t, T.gain, 290, 1210, q => priceTag(q, L('FAAYDA?', 'SAVING?'), { size: 56, fill: C.green }), { rot: -.03 });
   pop(g, t, T.risk, 780, 1210, q => priceTag(q, L('KHATRA?', 'RISK?'), { size: 56, fill: C.red }), { rot: .03 });
 }

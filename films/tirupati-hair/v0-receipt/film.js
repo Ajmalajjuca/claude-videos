@@ -2,13 +2,18 @@
 // budget line → the twist: the value is made after the auction (factories, wigs, export). No photos: hair bundles, the
 // rate card, the budget bar and the export chain are drawn in code. No people, no deity images (respectful, factual).
 // Every time comes from T in ../captions.js, so the English film (../../tirupati-hair-en) reuses this file.
-import { setup, kitInit, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed, mulberry,
+import { setup, kitInit, ST, bakePrint, loadImg, print, C, HEAD, XB, MONO, HAND, clamp, eo, kk, reg, shadowed, mulberry,
   pop, text, measure, counter, hand, strokeOn, ring, strike, tick, arrow, paper, priceTag, navyTab, stamp, highlight } from './kit.js';
 import { T, LANG } from './captions.js';
 export { renderFilm, audit, buildEvents, DUR } from './kit.js';
 const L = (hi, en) => (LANG === 'en' ? en : hi);
 
-export async function init() { await kitInit(); }
+export async function init() {
+  await kitInit();
+  const names = ['temple_photo'];
+  const I = Object.fromEntries(await Promise.all(names.map(async n => [n, await loadImg(`img/${n}.png`)])));
+  ST.temple = bakePrint(I.temple_photo, 600, 338, { fx: .5, fy: .5 });
+}
 
 // ---------- drawn objects ----------
 // a bundle of hair hanging from a red thread tie at (0, 0), len px long
@@ -39,8 +44,10 @@ function b1(g, t) {
 // ================= 2 · no secret: the temple sells it online =================
 function b2(g, t) {
   pop(g, t, T.secret, 40, 330, q => navyTab(q, L('KOI SECRET NAHI', 'NO SECRET')));
-  pop(g, t, T.temple, 540, 690, q => {
-    shadowed(q, () => { q.fillStyle = '#fff'; q.fillRect(-400, -230, 800, 460); }, { a: .28, blur: 20, y: 10 });
+  print(g, t, T.temple, 'temple', 540, 560, { rot: .02 });
+  pop(g, t, T.temple + .1, 540, 760, q => text(q, L('EK MANDIR (PHOTO) · ANDHRA PRADESH', 'A TEMPLE (PHOTO) · ANDHRA PRADESH'), 0, 0, { f: MONO, size: 16, c: C.inkSoft, align: 'center', track: 1 }));
+  pop(g, t, T.sells, 540, 990, q => { q.scale(.8, .8);
+    shadowed(q, () => { q.fillStyle = '#fff'; q.fillRect(-400, -230, 800, 460); }, { a: .28, blur: 20, y: 10 }); q.scale(1,1);
     q.fillStyle = C.navy; q.fillRect(-400, -230, 800, 64);
     for (let i = 0; i < 3; i++) { q.fillStyle = ['#da5148', '#ffd88d', '#9fd7b8'][i]; q.beginPath(); q.arc(-370 + i * 30, -198, 9, 0, 6.283); q.fill(); }
     text(q, 'e-AUCTION · HUMAN HAIR', -270, -188, { f: MONO, size: 24, c: '#fff', track: 2 });
@@ -49,9 +56,9 @@ function b2(g, t) {
     text(q, 'LOT 03 · GREY', -360, 40, { f: MONO, size: 30, c: C.ink, track: 1 });
     q.fillStyle = C.green; q.fillRect(150, 110, 220, 70); text(q, 'BID', 260, 158, { size: 40, c: '#fff', align: 'center' });
   }, { rot: -.015 });
-  pop(g, t, T.online, 160, 1010, q => stamp(q, 'ONLINE', { size: 50, c: C.green, rot: -.08 }), { thump: true });
-  hand(g, t, T.online + .5, L('sabke saamne', 'in the open'), 400, 1030, { size: 52, c: C.ink, d: .45 });
-  pop(g, t, T.real, 540, 1240, q => priceTag(q, L('ASLI DAAM?', 'REAL VALUE?'), { size: 64, fill: C.red }), { rot: .03 });
+  pop(g, t, T.online, 860, 860, q => stamp(q, 'ONLINE', { size: 50, c: C.green, rot: -.08 }), { thump: true });
+  hand(g, t, T.online + .5, L('sabke saamne', 'in the open'), 110, 1270, { size: 52, c: C.ink, d: .45 });
+  pop(g, t, T.real, 790, 1270, q => priceTag(q, L('ASLI DAAM?', 'REAL VALUE?'), { size: 44, fill: C.red }), { rot: .03 });
 }
 
 // ================= 3 · May: twelve lakh tonsures in 27 days =================
