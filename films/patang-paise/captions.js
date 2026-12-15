@@ -1,0 +1,62 @@
+// patang-paise: captions + duration, shared by every storyboard version of this film.
+// Arjun male voice (Hinglish, 84.0 s, 2026-12-15). Roman Hinglish from script.txt; onsets from audio/words.json
+// (ElevenLabs Scribe aligned to the take). Numbers as they read on screen (₹ digits).
+export const DUR = 85.0;
+export const CUES = [
+  ["Ten rupees ki patang.", 0.21],
+  ["Banaane waali ke haath mein 14 paise.", 1.9],
+  ["14 January ko Uttarayan hai,", 4.45],
+  ["aur poora Gujarat chhat par hoga.", 6.12],
+  ["Lekin ye patang aasmaan tak", 8.19],
+  ["pahunchne se pehle", 9.84],
+  ["kai haathon se guzarti hai.", 10.76],
+  ["Aakhir tak dekho,", 12.28],
+  ["batata hoon iska paisa", 13.24],
+  ["asal mein kahan rukta hai.", 14.53],
+  ["Pehle bada number.", 15.83],
+  ["Gujarat ki patang industry,", 16.93],
+  ["lagbhag ₹600 se ₹650 crore", 18.44],
+  ["ki maani jaati hai.", 21.2],
+  ["1 lakh se zyada log", 22.24],
+  ["isse jude hain.", 23.55],
+  ["Ab ek patang follow karo.", 24.47],
+  ["Ahmedabad ke bazaar mein", 25.88],
+  ["aam patang ₹5 se ₹50 tak bikti hai.", 27.16],
+  ["Maan lo tumne ₹10 waali li.", 29.71],
+  ["Wholesale mein aisi patang ka bhaav,", 31.51],
+  ["traders ke hisaab se,", 33.24],
+  ["₹4 se badhkar ₹5 hua.", 34.52],
+  ["Kyunki paper, baans ki teeli", 36.26],
+  ["aur mazdoori,", 38.12],
+  ["sab 25 se 30% mehenge ho gaye.", 39.04],
+  ["Aur jisne ghar baithkar ise banaya?", 41.67],
+  ["Ek report ke hisaab se,", 43.24],
+  ["Ahmedabad ki ek basti mein", 44.6],
+  ["auraton ko 1,000 patangon ke", 46.08],
+  ["₹100 milte hain.", 48.16],
+  ["Season mein ₹130 se ₹140.", 49.44],
+  ["Matlab ek patang ke", 51.56],
+  ["10 se 14 paise.", 52.88],
+  ["Ruko, asli baat abhi baaki hai.", 54.55],
+  ["Ye paisa bhi poore saal nahi aata.", 56.96],
+  ["November-December mein kaam itna,", 59.2],
+  ["ki raat ko 2-3 ghante ki neend.", 60.84],
+  ["Aur January se March,", 62.68],
+  ["lagbhag koi kaam nahi.", 63.96],
+  ["Toh ulta hai.", 65.43],
+  ["Patang ka paisa patang banaane mein nahi,", 66.6],
+  ["use sahi 2 hafte mein bechne mein hai.", 68.84],
+  ["Jiske paas stock, dukaan aur timing hai,", 71.24],
+  ["wahi kamaata hai.", 73.88],
+  ["Comment mein ek word likho: \"patang\".", 75.16],
+  ["Aur is Uttarayan, jab pech ladao,", 77.27],
+  ["toh yaad rakhna…", 79.24],
+  ["₹10 ki patang,", 80.24],
+  ["banaane waali ke haath mein 14 paise.", 81.6],
+];
+export const LINE_ENDS = [1.36, 4.12, 8.16, 12.24, 15.76, 16.88, 22.16, 24.4, 25.84, 29.68, 31.44, 36.24, 41.6, 43.2, 49.36, 51.52, 54.48, 56.88, 59.04, 62.64, 65.36, 66.56, 71.2, 74.88, 77.2, 84.08];
+export const LANG = 'hi';
+// beat times (word onsets) the boards land on; the English film has the same keys with its own times
+export const T = {
+  s2: 4.3, s3: 15.7, s4: 24.4, s5: 31.4, s6: 41.6, s7: 54.4, s8: 65.3, s9: 75.0, hook: 0.21, maker: 1.9, p14: 3.24, jan14: 4.45, uttarayan: 5.28, gujarat: 6.72, sky: 9.2, hands: 11.0, money: 14.04, big: 15.83, industry: 17.96, c600: 18.88, c650: 19.6, lakh: 22.24, follow: 24.47, bazaar: 26.48, r5: 27.84, r50: 28.32, maan: 29.71, r10: 30.44, wholesale: 31.51, traders: 33.24, w4: 34.52, w5: 35.36, paper: 36.61, baans: 37.24, labour: 38.28, pct: 39.3, home: 41.76, report: 43.52, basti: 45.52, women: 46.08, thousand: 46.72, h100: 48.16, season: 49.44, s130: 50.24, s140: 50.96, perKite: 51.56, p10: 52.88, p14b: 53.48, wait: 54.55, year: 57.12, novdec: 59.2, sleep: 61.52, janmar: 62.8, nowork: 64.6, ulta: 65.76, notMaking: 67.84, twoWeeks: 69.6, selling: 70.28, stock: 71.76, shop: 72.36, timing: 73.12, earns: 74.12, comment: 75.16, word: 76.53, pech: 78.4, remember: 79.36, loop10: 80.24, loopMaker: 81.6, loop14: 83.04,
+};
