@@ -1,0 +1,75 @@
+#!/bin/sh
+# pe: Paisa Explain board-film helper. Run from anywhere:  "<repo>/engine/pe" <command> ...
+# A film is films/<film>/ (one voiceover); a version is films/<film>/<version>/ (one storyboard of that voiceover).
+#
+#   pe news "<query>" [n]               this month's Indian news headlines (topic research, Google News)
+#   pe new <film>                         make films/<film>/ (put the voiceover at audio/vo.mp3, the script at script.txt)
+#   pe transcribe <film>                  word timings -> audio/words.json + audio/lines.json (whisper small)
+#   pe cues <film>                        draft captions.js from words.json (then edit the text: ₹ numbers, spelling)
+#   pe version <film>/<v> [--from <film>/<v>]   make a version folder (links + index.html + mix.py + film.js)
+#   pe lib [word ...]                     search the photo library (library/catalog.json) by tag/label
+#   pe use <film>/<v> <library file> [img name]   link a library picture into the version's img/
+#   pe search <film>/<v> <name> "<query>" [ov]   find photos (Commons; "ov" = Openverse CC0) -> dl/<name>/sheet.jpg
+#   pe pick <film>/<v> <name> <i> [<name> <i> ...]   download picked photos -> dl/<name>/full.png + dl/credits.json
+#   pe cut <film>/<v> [name ...]          cut out the photos listed in cutouts.json -> img/ (check dl/cutouts.jpg)
+#   pe print <film>/<v> <name> [img name] copy dl/<name>/full.png to img/ as a taped print (buildings, places)
+#   pe stills <film>/<v> <t> [<t> ...]    render stills + a one-row sheet stills/sheet.jpg (look at it)
+#   pe audit <film>/<v>                   layout audit: text on photos, overlaps, caption band, frame edges
+#   pe credits <film>/<v>                 write CREDITS.txt (paste into the video description)
+#   pe promote <film>/<v> [img=people/new-name ...]   move new pictures into library/ for later films
+#   pe libsheet                           rebuild the library contact sheets + table
+#   pe build <film>/<v> [out name]        full render -> films/<film>/videos/<film>_<v>.mp4 (queued, ~6 min)
+#   pe sheet <mp4> [n]                    contact sheet of a finished MP4 (n frames, default 12) -> <mp4>.sheet.jpg
+set -e
+ENGINE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$ENGINE"); FILMS="$ROOT/films"
+LIB=${LIB:-$HOME/lemo-opuscar}; PY="$LIB/.venv/bin/python"
+cmd=${1:-help}; [ $# -gt 0 ] && shift
+vdir() { d="$FILMS/$1"; [ -d "$d" ] || { echo "no such version folder: $d" >&2; exit 1; }; echo "$d"; }
+case "$cmd" in
+  news) python3 "$ENGINE/tools/news.py" "$@" ;;
+  new)
+    f="$FILMS/${1:?film name}"; mkdir -p "$f/audio" "$f/videos"
+    [ -f "$f/PLAN.md" ] || cp "$ENGINE/templates/PLAN.md" "$f/PLAN.md"
+    [ -f "$f/FACTS.md" ] || printf '# Facts check: %s\n\n| line | claim | status |\n|---|---|---|\n' "$1" > "$f/FACTS.md"
+    echo "made $f — now put the voiceover at $f/audio/vo.mp3 (and the script at $f/script.txt), then: pe transcribe $1" ;;
+  transcribe) f="$FILMS/${1:?film}"; "${WHISPER_PY:-$HOME/.venvs/media/bin/python}" "$ENGINE/tools/transcribe.py" "$f" ;;
+  cues) python3 "$ENGINE/tools/cues.py" "$FILMS/${1:?film}" ;;
+  version)
+    v=${1:?film/version}; d="$FILMS/$v"; f=$(dirname "$d"); [ -d "$f" ] || { echo "make the film first: pe new $(dirname "$v")"; exit 1; }
+    [ -e "$d" ] && { echo "exists: $d"; exit 1; }
+    mkdir -p "$d/img"; cd "$d"
+    ln -s ../../../engine/kit.js kit.js; ln -s ../../../brand brand; ln -s ../../../brand/fonts fonts; ln -s ../captions.js captions.js
+    cp "$ENGINE/templates/index.html" index.html
+    if [ "$2" = "--from" ]; then src=$(vdir "$3"); cp "$src/film.js" film.js; cp "$src/mix.py" mix.py; echo "film.js + mix.py copied from $3: rewrite its boards for the new script";
+    else cp "$ENGINE/templates/film.js" film.js; cp "$ENGINE/templates/mix.py" mix.py; fi
+    [ -f "$f/captions.js" ] || echo "note: $f/captions.js is missing (pe transcribe + pe cues)"
+    echo "made $d" ;;
+  lib) python3 - "$ROOT/library/catalog.json" "$@" <<'EOF'
+import json, sys
+cat = json.load(open(sys.argv[1])); q = [w.lower() for w in sys.argv[2:]]
+for c in cat:
+    h = (c['file'] + ' ' + c['label'] + ' ' + ' '.join(c['tags'])).lower()
+    if all(w in h for w in q): print(f"{c['file']:48} {c['kind']:7} used: {', '.join(c['used_in'])}" + ('  [same source as ' + ', '.join(c['same_source_as']) + ']' if c.get('same_source_as') else ''))
+EOF
+  ;;
+  use) d=$(vdir "$1"); src="$ROOT/library/$2"; [ -f "$src" ] || { echo "not in library: $2"; exit 1; }
+    n=${3:-$(basename "$2" .png)}; ln -sfn "../../../../library/$2" "$d/img/$n.png"; echo "img/$n.png -> library/$2" ;;
+  search) d=$(vdir "$1"); cd "$d"; if [ "$4" = "ov" ]; then "$PY" -I "$ENGINE/tools/ov.py" "$2" "$3"; else "$PY" -I "$ENGINE/tools/fetch.py" search "$2" "$3"; fi
+    echo "look at: $d/dl/$2/sheet.jpg" ;;
+  pick) d=$(vdir "$1"); shift; cd "$d"; "$PY" -I "$ENGINE/tools/fetch.py" pick "$@" ;;
+  cut) d=$(vdir "$1"); shift; cd "$d"; flock /tmp/board-cut.lock "$PY" -I "$ENGINE/tools/cut.py" cutouts.json "$@"; echo "check: $d/dl/cutouts.jpg" ;;
+  print) d=$(vdir "$1"); n=${3:-${2}_photo}; cp "$d/dl/$2/full.png" "$d/img/$n.png"; echo "img/$n.png (print; credit key $2: add {\"$n\": \"$2\"} to credits_map.json if the names differ)" ;;
+  stills) d=$(vdir "$1"); shift; mkdir -p "$d/stills"; cd "$LIB"; node core/render/still.mjs "$d" "$@" --size 1080x1920 --out "$d/stills" >/dev/null
+    cd "$d/stills"; a=""; fl=""; i=0; for t in "$@"; do a="$a -i t_$t.jpg"; fl="$fl[$i]scale=360:-2[s$i];"; i=$((i+1)); done
+    l=""; j=0; while [ $j -lt $i ]; do l="$l[s$j]"; j=$((j+1)); done
+    if [ $i -gt 1 ]; then ffmpeg -v error -y $a -filter_complex "$fl${l}hstack=$i" -q:v 3 sheet.jpg; else cp "t_$1.jpg" sheet.jpg; fi
+    echo "$d/stills/sheet.jpg" ;;
+  audit) d=$(vdir "$1"); cd "$LIB"; node "$ENGINE/tools/audit.mjs" "$d" ;;
+  credits) d=$(vdir "$1"); cd "$d"; python3 "$ENGINE/tools/credits.py" ;;
+  promote) d=$(vdir "$1"); shift; cd "$d"; "$PY" -I "$ENGINE/tools/promote.py" "$@"; "$PY" -I "$ENGINE/tools/libsheet.py" ;;
+  libsheet) "$PY" -I "$ENGINE/tools/libsheet.py" ;;
+  build) d=$(vdir "$1"); film=$(basename "$(dirname "$d")"); name=${2:-${film}_$(basename "$d")}; cd "$d"; sh "$ENGINE/tools/build.sh" "$name" ;;
+  sheet) m=${1:?mp4}; n=${2:-12}; dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$m")
+    ffmpeg -v error -y -i "$m" -vf "fps=$n/$dur,scale=270:-2,tile=6x$(( (n + 5) / 6 ))" -frames:v 1 -q:v 3 "$m.sheet.jpg"; echo "$m.sheet.jpg" ;;
+  *) sed -n '2,25p' "$0" | sed 's/^# \{0,1\}//' ;;
+esac

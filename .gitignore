@@ -1,0 +1,44 @@
+# This repo holds the CODE and DOCS to make board-style explainer videos, not the media.
+# Videos, voiceovers, photos and render scratch stay on your machine.
+
+# graft's local graph cache: regenerable, not committed (run `graft build`)
+/graft/
+
+# finished videos and voiceovers
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# photos, cut-outs, contact sheets, reference screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+# ...except the brand logos the engine draws on every board
+!brand/*.png
+!brand/logos/*.png
+
+# render scratch (pe search / stills / build)
+films/*/*/dl/
+films/*/*/stills/
+films/*/*/out/
+films/*/*/events.json
+films/*/*.old/
+films/*/*/*.old/
+
+# ElevenLabs run logs (account-specific ids, not useful to others)
+films/VO-RUNS*.md
+
+# tool caches
+__pycache__/
+*.pyc
+.playwright-mcp/
+node_modules/
+.DS_Store

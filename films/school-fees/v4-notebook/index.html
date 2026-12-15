@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>School fees — v4-notebook</title>
+<style>
+@font-face{font-family:'PopBlack';src:url('fonts/Poppins-Black.ttf') format('truetype')}
+@font-face{font-family:'PopXB';src:url('fonts/Poppins-ExtraBold.ttf') format('truetype')}
+@font-face{font-family:'PlexMonoB';src:url('fonts/IBMPlexMono-Bold.ttf') format('truetype')}
+@font-face{font-family:'KalamB';src:url('fonts/Kalam-Bold.ttf') format('truetype')}
+html,body{margin:0;background:#111;overflow:hidden}canvas{display:block}
+</style>
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { init, renderFilm, buildEvents, audit, DUR } from './film.js';
+const g = document.getElementById('c').getContext('2d');
+await Promise.all(['40px PopBlack', '40px PopXB', '20px PlexMonoB', '40px KalamB'].map(f => document.fonts.load(f, 'AB₹1')));
+await init();
+const Q = new URLSearchParams(location.search);
+window.DUR = DUR; window.EV = buildEvents();
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.AUDIT = (a, b, st) => { const r = {}; for (let t = a; t <= b; t += st) { const o = audit(g, t); if (o.length) r[t.toFixed(2)] = o; } return r; };
+window.READY = true;
+</script></body></html>

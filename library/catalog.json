@@ -1,0 +1,1677 @@
+[
+ {
+  "file": "objects/light-bulb.png",
+  "kind": "cutout",
+  "size": [
+   767,
+   1275
+  ],
+  "tags": [
+   "light",
+   "bulb"
+  ],
+  "label": "light bulb",
+  "credit": "\"Gluehlampe 01 KMJ-2.jpg\" by de:Benutzer:KMJ, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) - https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ-2.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/school-bus-yellow.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   875
+  ],
+  "tags": [
+   "school",
+   "bus",
+   "yellow"
+  ],
+  "label": "school bus yellow",
+  "credit": "\"School bus kerala.JPG\" by Pulari Studio Padapparamba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:School_bus_kerala.JPG",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/schoolboy-with-bag.png",
+  "kind": "cutout",
+  "size": [
+   647,
+   768
+  ],
+  "tags": [
+   "schoolboy",
+   "with",
+   "bag"
+  ],
+  "label": "schoolboy with bag",
+  "credit": "\"Helping Children From India's Slums\" by Brian Glanz, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/88978189@N00/3303154926",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/city-skyline-old-delhi.png",
+  "kind": "print",
+  "size": [
+   1400,
+   933
+  ],
+  "tags": [
+   "city",
+   "skyline",
+   "old",
+   "delhi"
+  ],
+  "label": "city skyline old delhi",
+  "credit": "\"Old Delhi city skyline from Jama Masjid, Delhi, India.jpg\" by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) - https://commons.wikimedia.org/wiki/File:Old_Delhi_city_skyline_from_Jama_Masjid,_Delhi,_India.jpg",
+  "license": "CC BY 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/lab-flask.png",
+  "kind": "cutout",
+  "size": [
+   727,
+   1338
+  ],
+  "tags": [
+   "lab",
+   "flask"
+  ],
+  "label": "lab flask",
+  "credit": "\"Baffled Erlenmeyer Flask 2.jpg\" by PhotoCave, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Baffled_Erlenmeyer_Flask_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/house-kerala.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   884
+  ],
+  "tags": [
+   "house",
+   "kerala"
+  ],
+  "label": "house kerala",
+  "credit": "\"Sreelekshmi Nivas,Kalluvathukkal.jpg\" by Shyjukollam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Sreelekshmi_Nivas,Kalluvathukkal.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/man-young-casual.png",
+  "kind": "cutout",
+  "size": [
+   338,
+   574
+  ],
+  "tags": [
+   "man",
+   "young",
+   "casual"
+  ],
+  "label": "man young casual",
+  "credit": "\"When you are in Pondy, take a picture against a yellow wall!\" by Nithi clicks, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/47850033@N08/47505938771",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/old-man-moustache.png",
+  "kind": "cutout",
+  "size": [
+   1499,
+   1600
+  ],
+  "tags": [
+   "old",
+   "man",
+   "moustache"
+  ],
+  "label": "old man moustache",
+  "credit": "\"Man with a moustache, Chambal, India.jpg\" by Yann (talk), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Man_with_a_moustache,_Chambal,_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/school-building-dhawaiya.png",
+  "kind": "print",
+  "size": [
+   960,
+   720
+  ],
+  "tags": [
+   "school",
+   "building",
+   "dhawaiya"
+  ],
+  "label": "school building dhawaiya",
+  "credit": "\"School Building Dhawaiya.jpg\" by Sachin Yadav, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:School_Building_Dhawaiya.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/wrench.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   961
+  ],
+  "tags": [
+   "wrench"
+  ],
+  "label": "wrench",
+  "credit": "\"AdjustableWrenchWhiteBackground.jpg\" by Raysonho @ Open Grid Scheduler / Grid Engine, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:AdjustableWrenchWhiteBackground.jpg",
+  "license": "CC0",
+  "used_in": [
+   "school-fees/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/teacher-woman-standing.png",
+  "kind": "cutout",
+  "size": [
+   307,
+   1149
+  ],
+  "tags": [
+   "teacher",
+   "woman",
+   "standing"
+  ],
+  "label": "teacher woman standing",
+  "credit": "\"Boys teacher and computers Gujarat.jpg\" by Yann, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) - https://commons.wikimedia.org/wiki/File:Boys_teacher_and_computers_Gujarat.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v0-receipt",
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/bungalow-colonial.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "bungalow",
+   "colonial"
+  ],
+  "label": "Bungalow",
+  "credit": "\"Colonial-Style Bungalow - Hastings Road - Allahabad - Uttar Pradesh - India (12564239855).jpg\" by Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:Colonial-Style_Bungalow_-_Hastings_Road_-_Allahabad_-_Uttar_Pradesh_-_India_(12564239855).jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ],
+  "same_source_as": [
+   "places/house-bungalow.png"
+  ]
+ },
+ {
+  "file": "places/schoolchildren-group-uniform.png",
+  "kind": "print",
+  "size": [
+   1600,
+   899
+  ],
+  "tags": [
+   "schoolchildren",
+   "group",
+   "uniform"
+  ],
+  "label": "School children",
+  "credit": "\"Indian school children at Hnahthial.jpg\" by Byronkhiangte, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Indian_school_children_at_Hnahthial.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "objects/padlock.png",
+  "kind": "cutout",
+  "size": [
+   749,
+   611
+  ],
+  "tags": [
+   "padlock"
+  ],
+  "label": "Padlock",
+  "credit": "\"Padlock klódka ubt.JPG\" by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com], CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) - https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v1-flow",
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/electricity-meter.png",
+  "kind": "cutout",
+  "size": [
+   933,
+   1137
+  ],
+  "tags": [
+   "electricity",
+   "meter"
+  ],
+  "label": "Electricity meter",
+  "credit": "\"Electricity meter in India.jpg\" by GautamSudhanshu, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Electricity_meter_in_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "objects/microscope.png",
+  "kind": "cutout",
+  "size": [
+   911,
+   1372
+  ],
+  "tags": [
+   "microscope"
+  ],
+  "label": "Microscope",
+  "credit": "\"Olympus CH2 microscope 3.jpg\" by Amada44, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Olympus_CH2_microscope_3.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "people/man-in-suit.png",
+  "kind": "cutout",
+  "size": [
+   289,
+   370
+  ],
+  "tags": [
+   "man",
+   "in",
+   "suit"
+  ],
+  "label": "Man in a suit (owner)",
+  "credit": "\"IMG_1940 (1)\" by jit bag, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/7533117@N07/8373214975",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v1-flow",
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/old-man-pink-turban.png",
+  "kind": "cutout",
+  "size": [
+   960,
+   1256
+  ],
+  "tags": [
+   "old",
+   "man",
+   "pink",
+   "turban"
+  ],
+  "label": "Older man (Papa)",
+  "credit": "\"Portrait of an old man with a pink turban, Rajasthan (6358879131).jpg\" by Christopher Michel, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:Portrait_of_an_old_man_with_a_pink_turban,_Rajasthan_(6358879131).jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "places/empty-plot-dry.png",
+  "kind": "print",
+  "size": [
+   1197,
+   1600
+  ],
+  "tags": [
+   "empty",
+   "plot",
+   "dry"
+  ],
+  "label": "Empty plot of land",
+  "credit": "\"Vacant land after demolition.jpg\" by NikosLikomitros, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Vacant_land_after_demolition.jpg",
+  "license": "CC0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "places/building-under-construction.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1087
+  ],
+  "tags": [
+   "building",
+   "under",
+   "construction"
+  ],
+  "label": "Building under construction",
+  "credit": "\"National law school , Navalurkottapattu.jpg\" by Umashankartrz, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:National_law_school_,_Navalurkottapattu.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "people/teacher-man-seated.png",
+  "kind": "cutout",
+  "size": [
+   924,
+   727
+  ],
+  "tags": [
+   "teacher",
+   "man",
+   "seated"
+  ],
+  "label": "Teacher",
+  "credit": "\"Eric Ozario ̠1.jpg\" by Outofindia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Eric_Ozario_%CC%A01.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "objects/toolbox-blue.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   860
+  ],
+  "tags": [
+   "toolbox",
+   "blue"
+  ],
+  "label": "Toolbox",
+  "credit": "\"Caisse à outils avec petit outillage.JPG\" by Rieul Techer, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Caisse_%C3%A0_outils_avec_petit_outillage.JPG",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ],
+  "same_source_as": [
+   "objects/toolbox-red.png"
+  ]
+ },
+ {
+  "file": "objects/van-maruti-omni.png",
+  "kind": "cutout",
+  "size": [
+   1373,
+   1219
+  ],
+  "tags": [
+   "van",
+   "maruti",
+   "omni"
+  ],
+  "label": "Van",
+  "credit": "\"Maruti Omni in India.jpg\" by John Tejas, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Maruti_Omni_in_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v1-flow"
+  ]
+ },
+ {
+  "file": "places/bank-building.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "bank",
+   "building"
+  ],
+  "label": "Bank building",
+  "credit": "\"Bank of India, Mumbai main branch as viewed from right side.jpg\" by DesiBoy101, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Bank_of_India,_Mumbai_main_branch_as_viewed_from_right_side.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "objects/school-van-force.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   1420
+  ],
+  "tags": [
+   "school",
+   "van",
+   "force"
+  ],
+  "label": "School bus",
+  "credit": "\"School buses.jpg\" by SJISE, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:School_buses.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "places/school-campus-big.png",
+  "kind": "print",
+  "size": [
+   1600,
+   811
+  ],
+  "tags": [
+   "school",
+   "campus",
+   "big"
+  ],
+  "label": "School campus",
+  "credit": "\"Nabadwip Hindu School at Nabadwip in Nadia district, West Bengal, India 01.jpg\" by Amitabha Gupta, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) - https://commons.wikimedia.org/wiki/File:Nabadwip_Hindu_School_at_Nabadwip_in_Nadia_district,_West_Bengal,_India_01.jpg",
+  "license": "CC BY 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "objects/ceiling-fan.png",
+  "kind": "cutout",
+  "size": [
+   1209,
+   1238
+  ],
+  "tags": [
+   "ceiling",
+   "fan"
+  ],
+  "label": "Ceiling fan",
+  "credit": "\"01 Rotating Ceiling fan at 640th of a second.JPG\" by Veera.sj, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:01_Rotating_Ceiling_fan_at_640th_of_a_second.JPG",
+  "license": "CC0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "objects/gavel.png",
+  "kind": "cutout",
+  "size": [
+   1577,
+   1071
+  ],
+  "tags": [
+   "gavel"
+  ],
+  "label": "Gavel",
+  "credit": "\"Legal Gavel (27571702173).jpg\" by Blogtrepreneur, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v2-coins",
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/schoolgirl-uniform.png",
+  "kind": "cutout",
+  "size": [
+   591,
+   1176
+  ],
+  "tags": [
+   "schoolgirl",
+   "uniform"
+  ],
+  "label": "Schoolgirl",
+  "credit": "\"School girl in her uniform, Sainikpuri, India.jpg\" by Nagarjun, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:School_girl_in_her_uniform,_Sainikpuri,_India.jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "places/house-bungalow.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "house",
+   "bungalow"
+  ],
+  "label": "House",
+  "credit": "\"Colonial-Style Bungalow - Hastings Road - Allahabad - Uttar Pradesh - India (12564239855).jpg\" by Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:Colonial-Style_Bungalow_-_Hastings_Road_-_Allahabad_-_Uttar_Pradesh_-_India_(12564239855).jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ],
+  "same_source_as": [
+   "places/bungalow-colonial.png"
+  ]
+ },
+ {
+  "file": "places/land-plot-empty.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1067
+  ],
+  "tags": [
+   "land",
+   "plot",
+   "empty"
+  ],
+  "label": "Land plot",
+  "credit": "\"An empty plot of land in GRA Wukari.jpg\" by Kambai Akau, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:An_empty_plot_of_land_in_GRA_Wukari.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ],
+  "same_source_as": [
+   "places/open-plot-land.png"
+  ]
+ },
+ {
+  "file": "people/man-in-kurta.png",
+  "kind": "cutout",
+  "size": [
+   609,
+   1600
+  ],
+  "tags": [
+   "man",
+   "in",
+   "kurta"
+  ],
+  "label": "Man (owner)",
+  "credit": "\"Man in Dhoti Kurta.JPG\" by Dsvyas, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Man_in_Dhoti_Kurta.JPG",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v2-coins",
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/old-man-white-turban.png",
+  "kind": "cutout",
+  "size": [
+   921,
+   1600
+  ],
+  "tags": [
+   "old",
+   "man",
+   "white",
+   "turban"
+  ],
+  "label": "Older man (Papa)",
+  "credit": "\"A portrait of an Indian Man in Traditional Kurta Pyjama.jpg\" by Zoltanpatonai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:A_portrait_of_an_Indian_Man_in_Traditional_Kurta_Pyjama.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ],
+  "same_source_as": [
+   "people/old-man-white-turban-2.png",
+   "people/old-man-in-kurta.png"
+  ]
+ },
+ {
+  "file": "objects/piggy-bank.png",
+  "kind": "cutout",
+  "size": [
+   897,
+   721
+  ],
+  "tags": [
+   "piggy",
+   "bank"
+  ],
+  "label": "Piggy bank",
+  "credit": "\"Free piggy bank image, finance\" by unknown, CC CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) - https://www.rawpixel.com/image/5912552/photo-image-public-domain-money-free",
+  "license": "CC CC0 1.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "objects/paint-roller.png",
+  "kind": "cutout",
+  "size": [
+   564,
+   752
+  ],
+  "tags": [
+   "paint",
+   "roller"
+  ],
+  "label": "Paint roller",
+  "credit": "\"Paint roller 2.jpg\" by Maggie, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:Paint_roller_2.jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "places/teacher-at-blackboard.png",
+  "kind": "print",
+  "size": [
+   1200,
+   800
+  ],
+  "tags": [
+   "teacher",
+   "at",
+   "blackboard"
+  ],
+  "label": "Teacher",
+  "credit": "\"First Lady Melania Trump's Visit\" by National Archives and Records Administration, CC CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) - https://www.rawpixel.com/image/4051216/first-lady-melania-trumps-visit-africa",
+  "license": "CC CC0 1.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "objects/test-tube-rack.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   1477
+  ],
+  "tags": [
+   "test",
+   "tube",
+   "rack"
+  ],
+  "label": "Test-tube rack",
+  "credit": "\"Stainless Steel Test Tube Rack.JPG\" by Sth.niv, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Stainless_Steel_Test_Tube_Rack.JPG",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v2-coins"
+  ]
+ },
+ {
+  "file": "places/bank-sbi-branch.png",
+  "kind": "print",
+  "size": [
+   1600,
+   900
+  ],
+  "tags": [
+   "bank",
+   "sbi",
+   "branch"
+  ],
+  "label": "Bank building",
+  "credit": "\"State Bank of India, Chandni Chowk branch, Delhi 04.jpg\" by Pinakpani, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Chandni_Chowk_branch,_Delhi_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "objects/lab-glassware.png",
+  "kind": "cutout",
+  "size": [
+   701,
+   600
+  ],
+  "tags": [
+   "lab",
+   "glassware"
+  ],
+  "label": "Lab glassware",
+  "credit": "\"Lab glassware.jpg\" by Tweenk, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) - https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg",
+  "license": "CC BY 3.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/school-buses.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "school",
+   "buses"
+  ],
+  "label": "School buses",
+  "credit": "\"Bus Bay at TVS Matriculation Higher Secondary School.JPG\" by Saravanan K (Capt.saravanan at en.wikipedia), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Bus_Bay_at_TVS_Matriculation_Higher_Secondary_School.JPG",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/school-campus-modern.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "school",
+   "campus",
+   "modern"
+  ],
+  "label": "School campus",
+  "credit": "\"Green Grove Public School Khanna.jpg\" by Sukhpalbajwa93, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Green_Grove_Public_School_Khanna.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/classroom-students-desks.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1198
+  ],
+  "tags": [
+   "classroom",
+   "students",
+   "desks"
+  ],
+  "label": "Classroom",
+  "credit": "\"Jagseer S Sidhu teaching school students about Wikipedia.jpg\" by Jagseer S Sidhu, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Jagseer_S_Sidhu_teaching_school_students_about_Wikipedia.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/solar-panel.png",
+  "kind": "print",
+  "size": [
+   1024,
+   683
+  ],
+  "tags": [
+   "solar",
+   "panel"
+  ],
+  "label": "Solar panel",
+  "credit": "\"Solar Panels are Installed Glacier\" by National Park Service, CC CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) - https://www.rawpixel.com/image/8732320/photo-image-public-domain-sun-nature",
+  "license": "CC CC0 1.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "objects/claw-hammer.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   686
+  ],
+  "tags": [
+   "claw",
+   "hammer"
+  ],
+  "label": "Hammer",
+  "credit": "\"Claw-hammer.jpg\" by Evan-Amos, Public domain - https://commons.wikimedia.org/wiki/File:Claw-hammer.jpg",
+  "license": "Public domain",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/house-kollam.png",
+  "kind": "print",
+  "size": [
+   1024,
+   768
+  ],
+  "tags": [
+   "house",
+   "kollam"
+  ],
+  "label": "House",
+  "credit": "\"Kollam residency\" by raj_nair81, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/38523933@N00/413807466",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "places/plot-for-sale.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1067
+  ],
+  "tags": [
+   "plot",
+   "for",
+   "sale"
+  ],
+  "label": "Land plot",
+  "credit": "\"Building plot for sale, Gedney Drove End - geograph.org.uk - 6245446.jpg\" by Hugh Venables, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:Building_plot_for_sale,_Gedney_Drove_End_-_geograph.org.uk_-_6245446.jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "objects/magnifying-glass.png",
+  "kind": "cutout",
+  "size": [
+   1016,
+   654
+  ],
+  "tags": [
+   "magnifying",
+   "glass"
+  ],
+  "label": "Magnifying glass",
+  "credit": "\"Vintage magnifying glass\" by unknown, CC CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) - https://www.rawpixel.com/image/5912126/image-public-domain-wooden-vintage",
+  "license": "CC CC0 1.0",
+  "used_in": [
+   "school-fees/v3-chart",
+   "fastag-annual-pass/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/man-in-shirt.png",
+  "kind": "cutout",
+  "size": [
+   681,
+   899
+  ],
+  "tags": [
+   "man",
+   "in",
+   "shirt"
+  ],
+  "label": "Man (owner)",
+  "credit": "\"A settled smile, Infosys colleague, wearing a black cotton insulated shirt, black hair, presales presentation, Beaverton, Oregon, USA\" by Wonderlane, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/71401718@N00/19725456196",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "people/old-man-white-turban-2.png",
+  "kind": "cutout",
+  "size": [
+   1000,
+   1600
+  ],
+  "tags": [
+   "old",
+   "man",
+   "white",
+   "turban",
+   "2"
+  ],
+  "label": "Older man (Papa)",
+  "credit": "\"A portrait of an Indian Man in Traditional Kurta Pyjama.jpg\" by Zoltanpatonai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:A_portrait_of_an_Indian_Man_in_Traditional_Kurta_Pyjama.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ],
+  "same_source_as": [
+   "people/old-man-white-turban.png",
+   "people/old-man-in-kurta.png"
+  ]
+ },
+ {
+  "file": "people/teacher-woman-desk.png",
+  "kind": "cutout",
+  "size": [
+   422,
+   463
+  ],
+  "tags": [
+   "teacher",
+   "woman",
+   "desk"
+  ],
+  "label": "Teacher",
+  "credit": "\"20131118-OC-RBN-0870\" by USDAgov, CC PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/) - https://www.flickr.com/photos/41284017@N08/12189515954",
+  "license": "CC PDM 1.0",
+  "used_in": [
+   "school-fees/v3-chart"
+  ]
+ },
+ {
+  "file": "people/schoolboy-running.png",
+  "kind": "cutout",
+  "size": [
+   910,
+   1600
+  ],
+  "tags": [
+   "schoolboy",
+   "running"
+  ],
+  "label": "schoolboy running",
+  "credit": "\"Playful Schoolchildren - Science City - Kolkata 2011-01-28 0299.JPG\" by Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) - https://commons.wikimedia.org/wiki/File:Playful_Schoolchildren_-_Science_City_-_Kolkata_2011-01-28_0299.JPG",
+  "license": "CC BY 3.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ],
+  "same_source_as": [
+   "people/schoolchildren-running.png"
+  ]
+ },
+ {
+  "file": "objects/broom.png",
+  "kind": "cutout",
+  "size": [
+   138,
+   1600
+  ],
+  "tags": [
+   "broom"
+  ],
+  "label": "broom",
+  "credit": "\"Hue Vietnam Broom-in-Càn-Thành-Palace-01.jpg\" by CEphoto, Uwe Aranas, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Broom-in-C%C3%A0n-Th%C3%A0nh-Palace-01.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "objects/calculator.png",
+  "kind": "cutout",
+  "size": [
+   1060,
+   1600
+  ],
+  "tags": [
+   "calculator"
+  ],
+  "label": "Calculator",
+  "credit": "\"Citizen SLD-100NR calculator.jpg\" by LoMit, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Citizen_SLD-100NR_calculator.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook",
+   "free-bus-bill/v0-receipt",
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/chemistry-chest.png",
+  "kind": "cutout",
+  "size": [
+   621,
+   722
+  ],
+  "tags": [
+   "chemistry",
+   "chest"
+  ],
+  "label": "Chemistry chest",
+  "credit": "\"Michael Faradays chemical chest, 19th century. (9660572319).jpg\" by Science Museum London / Science and Society Picture Library, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:Michael_Faradays_chemical_chest,_19th_century._(9660572319).jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "objects/table-fan.png",
+  "kind": "cutout",
+  "size": [
+   999,
+   1600
+  ],
+  "tags": [
+   "table",
+   "fan"
+  ],
+  "label": "Table fan",
+  "credit": "\"Table fan FT-1201 II 30 cm 9186.jpg\" by Gunnar Creutz, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Table_fan_FT-1201_II_30_cm_9186.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "places/haveli.png",
+  "kind": "print",
+  "size": [
+   1400,
+   1050
+  ],
+  "tags": [
+   "haveli"
+  ],
+  "label": "Haveli",
+  "credit": "\"Nathmal ki Haveli entrance.jpg\" by Sreesarkar, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Nathmal_ki_Haveli_entrance.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "people/schoolchildren-running.png",
+  "kind": "cutout",
+  "size": [
+   1253,
+   1600
+  ],
+  "tags": [
+   "schoolchildren",
+   "running"
+  ],
+  "label": "Schoolchildren running",
+  "credit": "\"Playful Schoolchildren - Science City - Kolkata 2011-01-28 0299.JPG\" by Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) - https://commons.wikimedia.org/wiki/File:Playful_Schoolchildren_-_Science_City_-_Kolkata_2011-01-28_0299.JPG",
+  "license": "CC BY 3.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ],
+  "same_source_as": [
+   "people/schoolboy-running.png"
+  ]
+ },
+ {
+  "file": "people/man-with-phone.png",
+  "kind": "cutout",
+  "size": [
+   967,
+   1600
+  ],
+  "tags": [
+   "man",
+   "with",
+   "phone"
+  ],
+  "label": "Man with phone (owner)",
+  "credit": "\"Man using smartphone outdoors.jpg\" by Bhullargraphic, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Man_using_smartphone_outdoors.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook",
+   "fastag-annual-pass/v0-receipt",
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/old-man-in-kurta.png",
+  "kind": "cutout",
+  "size": [
+   996,
+   1600
+  ],
+  "tags": [
+   "old",
+   "man",
+   "in",
+   "kurta"
+  ],
+  "label": "Older man (Papa)",
+  "credit": "\"A portrait of an Indian Man in Traditional Kurta Pyjama.jpg\" by Zoltanpatonai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:A_portrait_of_an_Indian_Man_in_Traditional_Kurta_Pyjama.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ],
+  "same_source_as": [
+   "people/old-man-white-turban.png",
+   "people/old-man-white-turban-2.png"
+  ]
+ },
+ {
+  "file": "objects/pencil.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   992
+  ],
+  "tags": [
+   "pencil"
+  ],
+  "label": "Pencil",
+  "credit": "\"2014-01-16-Hittegods (12009261426).jpg\" by Ole Palnatoke Andersen, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:2014-01-16-Hittegods_(12009261426).jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "places/open-plot-land.png",
+  "kind": "print",
+  "size": [
+   1400,
+   933
+  ],
+  "tags": [
+   "open",
+   "plot",
+   "land"
+  ],
+  "label": "Open plot of land",
+  "credit": "\"An empty plot of land in GRA Wukari.jpg\" by Kambai Akau, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:An_empty_plot_of_land_in_GRA_Wukari.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ],
+  "same_source_as": [
+   "places/land-plot-empty.png"
+  ]
+ },
+ {
+  "file": "places/school-building-adoor.png",
+  "kind": "print",
+  "size": [
+   1400,
+   1050
+  ],
+  "tags": [
+   "school",
+   "building",
+   "adoor"
+  ],
+  "label": "School building",
+  "credit": "\"Government High School Adoor, Kerala, India old building.jpg\" by Ramjchandran, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Government_High_School_Adoor,_Kerala,_India_old_building.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "places/classroom-teacher-students.png",
+  "kind": "print",
+  "size": [
+   1400,
+   1050
+  ],
+  "tags": [
+   "classroom",
+   "teacher",
+   "students"
+  ],
+  "label": "Classroom",
+  "credit": "\"Classroom in East Sikkim, India (3848315549).jpg\" by dhillan chandramowli, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) - https://commons.wikimedia.org/wiki/File:Classroom_in_East_Sikkim,_India_(3848315549).jpg",
+  "license": "CC BY-SA 2.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "objects/toolbox-red.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   860
+  ],
+  "tags": [
+   "toolbox",
+   "red"
+  ],
+  "label": "Toolbox",
+  "credit": "\"Caisse à outils avec petit outillage.JPG\" by Rieul Techer, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Caisse_%C3%A0_outils_avec_petit_outillage.JPG",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ],
+  "same_source_as": [
+   "objects/toolbox-blue.png"
+  ]
+ },
+ {
+  "file": "objects/school-van-white.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   1028
+  ],
+  "tags": [
+   "school",
+   "van",
+   "white"
+  ],
+  "label": "School van",
+  "credit": "\"School Van - Sargachi - Murshidabad 2014-11-11 8884.JPG\" by Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) - https://commons.wikimedia.org/wiki/File:School_Van_-_Sargachi_-_Murshidabad_2014-11-11_8884.JPG",
+  "license": "CC BY 3.0",
+  "used_in": [
+   "school-fees/v4-notebook"
+  ]
+ },
+ {
+  "file": "objects/ksrtc-city-bus.png",
+  "kind": "cutout",
+  "size": [
+   1072,
+   431
+  ],
+  "tags": [
+   "ksrtc",
+   "city",
+   "bus"
+  ],
+  "label": "ksrtc city bus",
+  "credit": "\"KSRTC-MCTC-Bus.jpg\" by Rsrikanth05, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:KSRTC-MCTC-Bus.jpg",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/ksrtc-bus-at-stand.png",
+  "kind": "print",
+  "size": [
+   1600,
+   843
+  ],
+  "tags": [
+   "ksrtc",
+   "bus",
+   "at",
+   "stand"
+  ],
+  "label": "ksrtc bus at stand",
+  "credit": "\"KSRTC Bus at puttaparthi.png\" by Yathra Visheshangal, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) - https://commons.wikimedia.org/wiki/File:KSRTC_Bus_at_puttaparthi.png",
+  "license": "CC BY 4.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/woman-bus-conductor.png",
+  "kind": "cutout",
+  "size": [
+   1454,
+   1586
+  ],
+  "tags": [
+   "woman",
+   "bus",
+   "conductor"
+  ],
+  "label": "woman bus conductor",
+  "credit": "\"মহিলা বাস কন্ডাক্টর Lady Bus Conductor 1.jpg\" by Sumasa, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE_%E0%A6%AC%E0%A6%BE%E0%A6%B8_%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0_Lady_Bus_Conductor_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/family-photo-at-home.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1231
+  ],
+  "tags": [
+   "family",
+   "photo",
+   "at",
+   "home"
+  ],
+  "label": "family photo at home",
+  "credit": "\"Rama Sethu Family Photo.JPG\" by Ramasethu2001, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Rama_Sethu_Family_Photo.JPG",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/vidhana-soudha.png",
+  "kind": "print",
+  "size": [
+   1280,
+   877
+  ],
+  "tags": [
+   "vidhana",
+   "soudha"
+  ],
+  "label": "vidhana soudha",
+  "credit": "\"Vidhan Soudha Bangalore Front view.JPG\" by Rameshng at Malayalam Wikipedia, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:Vidhan_Soudha_Bangalore_Front_view.JPG",
+  "license": "CC BY-SA 3.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/wallet-black-empty.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   1249
+  ],
+  "tags": [
+   "wallet",
+   "black",
+   "empty"
+  ],
+  "label": "wallet black empty",
+  "credit": "\"Wallet (AM 2018.22.7-2).jpg\" by Auckland Museum, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) - https://commons.wikimedia.org/wiki/File:Wallet_(AM_2018.22.7-2).jpg",
+  "license": "CC BY 4.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt",
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "people/woman-green-sari.png",
+  "kind": "cutout",
+  "size": [
+   690,
+   1058
+  ],
+  "tags": [
+   "woman",
+   "green",
+   "sari",
+   "passenger"
+  ],
+  "label": "Woman in green sari",
+  "credit": "\"Sari 2.jpg\" by Yann (talk), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Sari_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/rto-office-shimla.png",
+  "kind": "print",
+  "size": [
+   960,
+   540
+  ],
+  "tags": [
+   "rto",
+   "office",
+   "shimla"
+  ],
+  "label": "rto office shimla",
+  "credit": "\"Regional Transport Office Shimla.jpg\" by Sumita Roy Dutta, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Regional_Transport_Office_Shimla.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/chandigarh-secretariat.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1067
+  ],
+  "tags": [
+   "chandigarh",
+   "secretariat"
+  ],
+  "label": "chandigarh secretariat",
+  "credit": "\"Chandigarh Secretariat.jpg\" by Lian Chang from New York City, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:Chandigarh_Secretariat.jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/suv-white-side.png",
+  "kind": "cutout",
+  "size": [
+   1600,
+   640
+  ],
+  "tags": [
+   "suv",
+   "white",
+   "side"
+  ],
+  "label": "suv white side",
+  "credit": "\"Toyota Fortuner in Milnerton, Cape Town.jpg\" by Husskeyy, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_in_Milnerton,_Cape_Town.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt",
+   "fastag-annual-pass/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/motorcycle-black-side.png",
+  "kind": "cutout",
+  "size": [
+   960,
+   721
+  ],
+  "tags": [
+   "motorcycle",
+   "black",
+   "side"
+  ],
+  "label": "motorcycle black side",
+  "credit": "\"Hero Honda Splendor Plus 2007.jpg\" by Sonachalam 2k Ramalingame, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Hero_Honda_Splendor_Plus_2007.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/cctv-camera-pole.png",
+  "kind": "cutout",
+  "size": [
+   843,
+   1600
+  ],
+  "tags": [
+   "cctv",
+   "camera",
+   "pole"
+  ],
+  "label": "cctv camera pole",
+  "credit": "\"Moscow, surveilance cameras, July 2025 01.jpg\" by Retired electrician, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Moscow,_surveilance_cameras,_July_2025_01.jpg",
+  "license": "CC0",
+  "used_in": [
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/supreme-court-of-india.png",
+  "kind": "print",
+  "size": [
+   1600,
+   997
+  ],
+  "tags": [
+   "supreme",
+   "court",
+   "of",
+   "india"
+  ],
+  "label": "supreme court of india",
+  "credit": "\"Supreme Court of India 01.jpg\" by Subhashish Panigrahi, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/traffic-police-checking-bangalore.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "traffic",
+   "police",
+   "checking",
+   "bangalore"
+  ],
+  "label": "traffic police checking bangalore",
+  "credit": "\"Interceptor of Bangalore Traffic Police.jpg\" by Bharathiya, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Interceptor_of_Bangalore_Traffic_Police.jpg",
+  "license": "CC0",
+  "used_in": [
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/police-tow-truck.png",
+  "kind": "print",
+  "size": [
+   1600,
+   900
+  ],
+  "tags": [
+   "police",
+   "tow",
+   "truck"
+  ],
+  "label": "police tow truck",
+  "credit": "\"MizoramPolice407Tow truck.jpg\" by ChrisLalmuanpuia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:MizoramPolice407Tow_truck.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "unpaid-challans/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/bus-apsrtc-front.png",
+  "kind": "cutout",
+  "size": [
+   1050,
+   1029
+  ],
+  "tags": [
+   "bus",
+   "apsrtc",
+   "front"
+  ],
+  "label": "bus apsrtc front",
+  "credit": "\"APSRTC Bus 07122014.jpg\" by Nikhilb239, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) - https://commons.wikimedia.org/wiki/File:APSRTC_Bus_07122014.jpg",
+  "license": "CC BY 3.0",
+  "used_in": [
+   "fastag-annual-pass/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/toll-plaza-nandgaon-peth.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "toll",
+   "plaza",
+   "nandgaon",
+   "peth"
+  ],
+  "label": "toll plaza nandgaon peth",
+  "credit": "\"Nandgaon Peth Toll Plaza.jpg\" by Ganesh Dhamodkar, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Nandgaon_Peth_Toll_Plaza.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "fastag-annual-pass/v0-receipt"
+  ]
+ },
+ {
+  "file": "objects/truck-ashok-leyland-orange.png",
+  "kind": "cutout",
+  "size": [
+   1191,
+   1151
+  ],
+  "tags": [
+   "truck",
+   "ashok",
+   "leyland",
+   "orange",
+   "lorry"
+  ],
+  "label": "truck ashok leyland orange",
+  "credit": "\"A typical Indian lorry waits for it's load of CTC tea (28145808723).jpg\" by shankar s. from Dubai, united arab emirates, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:A_typical_Indian_lorry_waits_for_it%27s_load_of_CTC_tea_(28145808723).jpg",
+  "license": "CC BY 2.0",
+  "used_in": [
+   "fastag-annual-pass/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/temple-dharmaraya-bangalore.png",
+  "kind": "print",
+  "size": [
+   1549,
+   1600
+  ],
+  "tags": [
+   "temple",
+   "dharmaraya",
+   "bangalore"
+  ],
+  "label": "temple dharmaraya bangalore",
+  "credit": "\"Dharmaraya Swamy Temple Bangalore edit1.jpg\" by Muhammad Mahdi Karim, GFDL 1.2 (http://www.gnu.org/licenses/old-licenses/fdl-1.2.html) - https://commons.wikimedia.org/wiki/File:Dharmaraya_Swamy_Temple_Bangalore_edit1.jpg",
+  "license": "GFDL 1.2",
+  "used_in": [
+   "free-bus-bill/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/kochi-marine-drive-boats.png",
+  "kind": "print",
+  "size": [
+   1600,
+   900
+  ],
+  "tags": [
+   "kochi",
+   "marine",
+   "drive",
+   "boats"
+  ],
+  "label": "kochi marine drive boats",
+  "credit": "\"Boats at Marine drive Kochi IMG 20260505 164331798.jpg\" by Ranjithsiji, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Boats_at_Marine_drive_Kochi_IMG_20260505_164331798.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/golghar-patna.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1200
+  ],
+  "tags": [
+   "golghar",
+   "patna"
+  ],
+  "label": "golghar patna",
+  "credit": "\"Patna Golghar 2.jpg\" by Venkygrams, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Patna_Golghar_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt"
+  ]
+ },
+ {
+  "file": "places/chandigarh-tree-lined-road.png",
+  "kind": "print",
+  "size": [
+   1600,
+   1067
+  ],
+  "tags": [
+   "chandigarh",
+   "tree",
+   "lined",
+   "road"
+  ],
+  "label": "chandigarh tree lined road",
+  "credit": "\"Road in Chandigarh.jpg\" by UnpetitproleX, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Road_in_Chandigarh.jpg",
+  "license": "CC BY-SA 4.0",
+  "used_in": [
+   "number-plate-auction/v0-receipt"
+  ]
+ }
+]
