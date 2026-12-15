@@ -1,7 +1,7 @@
 # station-parking (English): script
 
 English version of `../station-parking/script.md` (same facts, hisaab table and accuracy note; see `FACTS.md`, copied from `../station-parking/FACTS.md`).
-Voice: Zara - Tech Reels & Shorts Influencer (Indian-English), eleven_v4.
+Voice: Arjun - Indian Hinglish (male, `3GWSpjn7tfVISB5tun6E`), eleven_v4.
 
 ## VIDEO TITLE
 Why Is Station Parking Costlier Than the Airport? A ₹84,000-a-Day Contract
@@ -33,4 +33,4 @@ Comment one word: "parchi".
 And next time you go to the station, think… park your car for a day, one thousand and eighty-five rupees.
 
 ## WORD COUNT
-283 words; Zara reads ~168 WPM → approx. 101 s (at 150 WPM approx. 113 s). Target 60–120 s: met (approx.).
+283 words; Arjun ~150 WPM → approx. 113 s. Target 60–120 s: met (approx.).

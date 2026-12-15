@@ -18,11 +18,11 @@ Duration: about 110 sec (60–120 s range)
 Note on the topic card: the card said "kai parivaar loan lete hain"; the 2026 survey shows only ~9% took bank loans, so the flip is now "savings, not EMI".
 
 ## 4. VOICEOVER SCRIPT
-Hinglish (Laura), the same text as `script.txt`:
+Hinglish (Arjun - Indian Hinglish, male), the same text as `script.txt`:
 
 एक रात की शादी। पूरे साल की कमाई।
 
-अभी-अभी शादियों का season खत्म हुआ। Traders की body CAIT के हिसाब से, सिर्फ twenty-five दिनों में लगभग fifty-two lakh शादियाँ। और खर्च, लगभग seven point five lakh crore rupees। आखिर तक देखो, बताती हूँ इसका असली bill कौन भरता है, और कैसे।
+अभी-अभी शादियों का season खत्म हुआ। Traders की body CAIT के हिसाब से, सिर्फ twenty-five दिनों में लगभग fifty-two lakh शादियाँ। और खर्च, लगभग seven point five lakh crore rupees। आखिर तक देखो, बताता हूँ इसका असली bill कौन भरता है, और कैसे।
 
 पहले average निकालो। Seven point five lakh crore को fifty-two lakh शादियों में बाँटो। एक शादी, लगभग fourteen lakh rupees।
 
@@ -45,7 +45,7 @@ Comment में एक word लिखो, "budget"।
 क्योंकि आखिर में सवाल वही है… एक रात की शादी, या पूरे साल की कमाई?
 
 ## 5. WORD COUNT CHECK
-273 spoken words. Laura ~150 WPM → approx. 109 s; at 140 WPM approx. 117 s. Target 60–120 s: met (approx.).
+273 spoken words. Arjun ~150 WPM → approx. 109 s; at 140 WPM approx. 117 s. Target 60–120 s: met (approx.).
 
 ## 6. HISAAB TABLE
 | # | Number | Meaning | Source (link) | Year/Date | Type |

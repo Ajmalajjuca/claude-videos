@@ -17,11 +17,11 @@ Duration: about 110 sec (60–120 s range)
 ★ Why #2 wins: every viewer gets these SMS every day and thinks they are free, so the line hits personally in under two seconds. It also makes the last line loop straight back into the first.
 
 ## 4. VOICEOVER SCRIPT
-Hinglish (Laura), the same text as `script.txt`:
+Hinglish (Arjun - Indian Hinglish, male), the same text as `script.txt`:
 
 ये SMS free नहीं था। तुम हर साल इसके पैसे भरते थे।
 
-हर बार जब तुम UPI से चाय के पैसे देते हो, phone पर एक SMS आता है। January से, बहुत लोगों के लिए ये SMS आना बंद हो जाएगा। आखिर तक देखो, बताती हूँ इसमें तुम्हारा फ़ायदा कितना है, और खतरा कहाँ है।
+हर बार जब तुम UPI से चाय के पैसे देते हो, phone पर एक SMS आता है। January से, बहुत लोगों के लिए ये SMS आना बंद हो जाएगा। आखिर तक देखो, बताता हूँ इसमें तुम्हारा फ़ायदा कितना है, और खतरा कहाँ है।
 
 पहले charge। कई banks transaction SMS के लिए हर quarter fifteen से eighteen rupees काटते थे। एक बड़े bank में, कम balance वाले account पर fifteen rupees plus GST। मतलब साल के लगभग sixty से seventy-two rupees।
 
@@ -42,7 +42,7 @@ Comment में एक word लिखो, "alert"।
 और याद रखना… ये SMS free नहीं था।
 
 ## 5. WORD COUNT CHECK
-269 spoken words (numbers spoken in English count as their words). Laura reads ~150 WPM → approx. 108 s; at 140 WPM approx. 115 s. Target 60–120 s: met (approx.).
+269 spoken words (numbers spoken in English count as their words). Arjun ~150 WPM → approx. 108 s; at 140 WPM approx. 115 s. Target 60–120 s: met (approx.).
 
 ## 6. HISAAB TABLE
 | # | Number | Meaning | Source (link) | Year/Date | Type |

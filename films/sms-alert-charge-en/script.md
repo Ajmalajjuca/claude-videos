@@ -1,7 +1,7 @@
 # sms-alert-charge (English): script
 
 English version of `../sms-alert-charge/script.md` (same facts, hisaab table and accuracy note; see `FACTS.md`, copied from `../sms-alert-charge/FACTS.md`).
-Voice: Zara - Tech Reels & Shorts Influencer (Indian-English), eleven_v4.
+Voice: Arjun - Indian Hinglish (male, `3GWSpjn7tfVISB5tun6E`), eleven_v4.
 
 ## VIDEO TITLE
 Your Bank's ₹15 SMS: Stopping in January, But Is Your Alarm Stopping Too?
@@ -31,4 +31,4 @@ Comment one word: "alert".
 And remember… this SMS was never free.
 
 ## WORD COUNT
-264 words; Zara reads ~168 WPM → approx. 94 s (at 150 WPM approx. 106 s). Target 60–120 s: met (approx.).
+264 words; Arjun ~150 WPM → approx. 106 s. Target 60–120 s: met (approx.).

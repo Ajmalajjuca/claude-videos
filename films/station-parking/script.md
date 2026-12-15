@@ -18,11 +18,11 @@ Duration: about 105 sec (60–120 s range)
 Note on the topic card: the card's hook used Bandra's ₹41,730/day; Chennai Egmore's ₹1,085/day rate and ₹3.06 crore licence give a sharper opening, and Bandra becomes the flip.
 
 ## 4. VOICEOVER SCRIPT
-Hinglish (Laura), the same text as `script.txt`:
+Hinglish (Arjun - Indian Hinglish, male), the same text as `script.txt`:
 
 Station पर एक दिन car खड़ी करो, one thousand eighty-five rupees। Airport से भी महँगा।
 
-ये Chennai के Egmore station की multi-level parking का rate है, twenty-four hours के लिए। और ये सिर्फ Chennai की कहानी नहीं। आखिर तक देखो, बताती हूँ ये parchi असल में कौन लिखता है।
+ये Chennai के Egmore station की multi-level parking का rate है, twenty-four hours के लिए। और ये सिर्फ Chennai की कहानी नहीं। आखिर तक देखो, बताता हूँ ये parchi असल में कौन लिखता है।
 
 बड़े stations पर parking railway खुद नहीं चलाती। वो जगह e-auction में ठेके पर देती है। जो सबसे ऊँची बोली लगाए, ठेका उसका।
 
@@ -45,7 +45,7 @@ Comment में एक word लिखो, "parchi"।
 और next time station जाओ, तो सोचना… एक दिन car खड़ी करो, one thousand eighty-five rupees।
 
 ## 5. WORD COUNT CHECK
-257 spoken words. Laura ~150 WPM → approx. 103 s; at 140 WPM approx. 110 s. Target 60–120 s: met (approx.).
+257 spoken words. Arjun ~150 WPM → approx. 103 s; at 140 WPM approx. 110 s. Target 60–120 s: met (approx.).
 
 ## 6. HISAAB TABLE
 | # | Number | Meaning | Source (link) | Year/Date | Type |

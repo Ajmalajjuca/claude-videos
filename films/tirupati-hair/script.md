@@ -17,11 +17,11 @@ Duration: about 115 sec (60–120 s range)
 ★ Why #3 wins: crores of families have done this mundan, so the picture is instant, and "auction" is a real, public fact (TTD runs it openly), not a scandal. It is respectful and still stops the thumb.
 
 ## 4. VOICEOVER SCRIPT
-Hinglish (Laura), the same text as `script.txt`:
+Hinglish (Arjun - Indian Hinglish, male), the same text as `script.txt`:
 
 तुमने बाल भगवान को दिए। फिर उनका auction हुआ।
 
-ये कोई secret नहीं है। Temple खुद ये बाल बेचता है, online, सबके सामने। आखिर तक देखो, बताती हूँ इन बालों का असली दाम कहाँ बनता है।
+ये कोई secret नहीं है। Temple खुद ये बाल बेचता है, online, सबके सामने। आखिर तक देखो, बताता हूँ इन बालों का असली दाम कहाँ बनता है।
 
 सिर्फ May के twenty-seven दिनों में, Tirumala में twelve lakh से ज़्यादा लोगों ने मुंडन कराया।
 
@@ -42,7 +42,7 @@ Comment में एक word लिखो, "wig"।
 और next time कोई कहे, बाल तो बेकार हैं… याद रखना, तुमने बाल भगवान को दिए, फिर उनका auction हुआ।
 
 ## 5. WORD COUNT CHECK
-278 spoken words. Laura ~150 WPM → approx. 111 s; at 140 WPM approx. 119 s. Target 60–120 s: met (approx.).
+278 spoken words. Arjun ~150 WPM → approx. 111 s; at 140 WPM approx. 119 s. Target 60–120 s: met (approx.).
 
 ## 6. HISAAB TABLE
 | # | Number | Meaning | Source (link) | Year/Date | Type |

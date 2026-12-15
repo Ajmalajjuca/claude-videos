@@ -1,7 +1,7 @@
 # shaadi-kharcha (English): script
 
 English version of `../shaadi-kharcha/script.md` (same facts, hisaab table and accuracy note; see `FACTS.md`, copied from `../shaadi-kharcha/FACTS.md`).
-Voice: Zara - Tech Reels & Shorts Influencer (Indian-English), eleven_v4.
+Voice: Arjun - Indian Hinglish (male, `3GWSpjn7tfVISB5tun6E`), eleven_v4.
 
 ## VIDEO TITLE
 One Night's Wedding, A Whole Year's Income: The ₹7.5 Lakh Crore Season
@@ -33,4 +33,4 @@ Comment one word: "budget".
 Because in the end, the question is the same… one night's wedding, or a whole year's income?
 
 ## WORD COUNT
-278 words; Zara reads ~168 WPM → approx. 99 s (at 150 WPM approx. 111 s). Target 60–120 s: met (approx.).
+278 words; Arjun ~150 WPM → approx. 111 s. Target 60–120 s: met (approx.).

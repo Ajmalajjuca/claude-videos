@@ -1,7 +1,7 @@
 # patang-paise (English): script
 
 English version of `../patang-paise/script.md` (same facts, hisaab table and accuracy note; see `FACTS.md`, copied from `../patang-paise/FACTS.md`).
-Voice: Zara - Tech Reels & Shorts Influencer (Indian-English), eleven_v4.
+Voice: Arjun - Indian Hinglish (male, `3GWSpjn7tfVISB5tun6E`), eleven_v4.
 
 ## VIDEO TITLE
 A ₹10 Kite, 14 Paise for the Maker: The Real Maths of Uttarayan
@@ -31,4 +31,4 @@ Comment one word: "patang".
 And this Uttarayan, when you fly your kite, remember… a ten-rupee kite, and the woman who made it gets fourteen paise.
 
 ## WORD COUNT
-277 words; Zara reads ~168 WPM → approx. 99 s (at 150 WPM approx. 111 s). Target 60–120 s: met (approx.).
+277 words; Arjun ~150 WPM → approx. 111 s. Target 60–120 s: met (approx.).

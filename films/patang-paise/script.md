@@ -18,11 +18,11 @@ Duration: about 105 sec (60–120 s range)
 Note on the topic card: the card's ₹625 crore figure was from 2017-18, so the story now rests on the per-kite wage and wholesale price (stronger, more recent data).
 
 ## 4. VOICEOVER SCRIPT
-Hinglish (Laura), the same text as `script.txt`:
+Hinglish (Arjun - Indian Hinglish, male), the same text as `script.txt`:
 
 Ten rupees की पतंग। बनाने वाली के हाथ में fourteen paise।
 
-Fourteen January को Uttarayan है, और पूरा Gujarat छत पर होगा। लेकिन ये पतंग आसमान तक पहुँचने से पहले कई हाथों से गुज़रती है। आखिर तक देखो, बताती हूँ इसका पैसा असल में कहाँ रुकता है।
+Fourteen January को Uttarayan है, और पूरा Gujarat छत पर होगा। लेकिन ये पतंग आसमान तक पहुँचने से पहले कई हाथों से गुज़रती है। आखिर तक देखो, बताता हूँ इसका पैसा असल में कहाँ रुकता है।
 
 पहले बड़ा number। Gujarat की पतंग industry, लगभग six hundred से six hundred fifty crore rupees की मानी जाती है। एक लाख से ज़्यादा लोग इससे जुड़े हैं।
 
@@ -43,7 +43,7 @@ Comment में एक word लिखो, "patang"।
 और इस Uttarayan, जब पेच लड़ाओ, तो याद रखना… ten rupees की पतंग, बनाने वाली के हाथ में fourteen paise।
 
 ## 5. WORD COUNT CHECK
-258 spoken words. Laura ~150 WPM → approx. 103 s; at 140 WPM approx. 111 s. Target 60–120 s: met (approx.).
+258 spoken words. Arjun ~150 WPM → approx. 103 s; at 140 WPM approx. 111 s. Target 60–120 s: met (approx.).
 
 ## 6. HISAAB TABLE
 | # | Number | Meaning | Source (link) | Year/Date | Type |

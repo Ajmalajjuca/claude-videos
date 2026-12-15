@@ -1,7 +1,7 @@
 # tirupati-hair (English): script
 
 English version of `../tirupati-hair/script.md` (same facts, hisaab table and accuracy note; see `FACTS.md`, copied from `../tirupati-hair/FACTS.md`).
-Voice: Zara - Tech Reels & Shorts Influencer (Indian-English), eleven_v4.
+Voice: Arjun - Indian Hinglish (male, `3GWSpjn7tfVISB5tun6E`), eleven_v4.
 
 ## VIDEO TITLE
 Where Does Hair Offered at Tirupati Go? From ₹175 Crore to Wigs
@@ -31,4 +31,4 @@ Comment one word: "wig".
 And next time someone says hair is worthless… remember, you offered your hair to God, then it was auctioned.
 
 ## WORD COUNT
-263 words; Zara reads ~168 WPM → approx. 94 s (at 150 WPM approx. 105 s). Target 60–120 s: met (approx.).
+263 words; Arjun ~150 WPM → approx. 105 s. Target 60–120 s: met (approx.).
